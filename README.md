@@ -1,6 +1,6 @@
 # Newsletter generator for the Beta Mu chapter
 
-[Example Newsletter](https://zacharierodiere.com/hkn/newsletters/2026-03-12/news.html).
+[Example Newsletter](https://zrodiere.com/hkn/newsletters/2026-03-12/news.html).
 
 ![March 12 Newsletter](./news.png)
 
